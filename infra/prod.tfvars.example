@@ -1,0 +1,12 @@
+project_id           = "frigo-exact-dashboard"
+domain               = "dashboard.example.nl"
+allowed_ip_ranges    = ["203.0.113.10/32"] # kantoor-IP(s), nooit 0.0.0.0/0
+entra_tenant_id      = "00000000-0000-0000-0000-000000000000"
+entra_client_id      = "00000000-0000-0000-0000-000000000000"
+enable_microsoft_login = false # true na README stap 5
+iap_login_page_uri   = "" # vullen na README stap 6
+allowed_email_domain = "example.nl"
+exact_division       = "1234567"
+sync_image           = "europe-west4-docker.pkg.dev/frigo-exact-dashboard/exact-dashboard/sync:v1"
+dashboard_image      = "europe-west4-docker.pkg.dev/frigo-exact-dashboard/exact-dashboard/dashboard:v1"
+alert_email          = "it@example.nl"

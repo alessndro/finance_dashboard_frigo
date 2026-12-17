@@ -1,0 +1,21 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Nooit committen: echte variabelen en sleutels
+*.tfvars
+!*.tfvars.example
+*.json.key
+*credentials*.json
+.env
+# Uitzondering: niet-geheime omgevingsconfig (IP's, ids). Bevat nooit secrets.
+!infra/prod.tfvars
