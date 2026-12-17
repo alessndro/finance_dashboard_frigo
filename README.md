@@ -75,6 +75,7 @@ Bronnen (geen officiële Exact-pagina; de Exact-kennisbank zit achter een login,
 
 - **Wie een PR kan openen, kan code draaien met de plan-identiteit.** Die heeft `roles/viewer` en kan het Entra-secret lezen. Houd schrijfrechten op de repo daarom klein (alleen jij), en zet branch protection aan.
 - **Thuiswerken:** buiten de IP-allowlist werkt het dashboard niet. Wil je dat wel, dan moeten mensen via de bedrijfs-VPN met een vast uitgaand IP. Zet de allowlist niet open.
+- **Tijdelijk: Exact gekoppeld met een persoonlijk account.** Het token heeft dan al jouw rechten, inclusief schrijven en boeken. Lekt het token uit, dan kan iemand daarmee alles wat jij in Exact kunt. Daarnaast breekt de koppeling als jouw account wordt geblokkeerd of als je je wachtwoord of MFA reset. *Vervolgstap:* maak een aparte Exact-gebruiker met alleen leesrechten en doe stap 7 opnieuw met die gebruiker.
 - **Breekt de Exact-token-keten** (de job faalt langer dan 30 dagen, of er draaien twee refreshes tegelijk), dan moet je stap 7 opnieuw doen. De alert maakt dat zichtbaar.
 
 ## Bekende open punten
